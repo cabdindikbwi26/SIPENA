@@ -1,0 +1,8 @@
+{
+  "name": "Remix SIPENA Cabdin Banyuwangi",
+  "description": "Sistem Penilaian \u0026 Evaluasi Bawahan (BerAKHLAK) Cabang Dinas Pendidikan Wilayah Kabupaten Banyuwangi, Pemerintah Provinsi Jawa Timur.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
